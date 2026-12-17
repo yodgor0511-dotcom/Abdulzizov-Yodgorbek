@@ -1,0 +1,6 @@
+{
+  "name": "AvtoServis Pro",
+  "description": "AvtoserviAvtoserviss jamoaviy boshqaruvi, davlat korxonalari avtoparki, prays-list, chegirma vaucherlari, xodimlar statistikasi va Telegram texosmotr hisoboti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

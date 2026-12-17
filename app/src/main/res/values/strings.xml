@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AvtoServis Pro</string>
+    <string name="nav_dashboard">Boshqaruv</string>
+    <string name="nav_clients">Korxonalar</string>
+    <string name="nav_orders">Buyurtmalar</string>
+    <string name="nav_catalog">Prays</string>
+    <string name="nav_team">Jamoa</string>
+    <string name="action_add">Qo‘shish</string>
+    <string name="action_save">Saqlash</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_send_telegram">Telegramga yuborish</string>
+    <string name="local_mode_banner_title">Qurilma xotirasida ishlamoqda</string>
+    <string name="local_mode_banner_desc">Barcha ma’lumotlar qurilmada saqlanadi. Jamoa hisobotlarini Telegram orqali ulashishingiz mumkin.</string>
+</resources>
